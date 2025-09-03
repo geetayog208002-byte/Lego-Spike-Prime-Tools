@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Divide by 17.5</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; }
+    input, button { font-size: 1em; padding: 8px; margin: 5px 0; }
+    #result { margin-top: 15px; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <h2>Know the distance you have to travel (small wheels)</h2>
+  
+  <label for="inputNumber">Enter a number:</label><br/>
+  <input type="number" id="inputNumber" placeholder="Type a number" /><br/>
+  <button onclick="divideNumber()">Divide</button>
+  
+  <div id="result"></div>
+
+  <script>
+    function divideNumber() {
+      const input = document.getElementById('inputNumber').value;
+      if(input === '') {
+        document.getElementById('result').innerText = 'Please enter a number.';
+        return;
+      }
+      const num = Number(input);
+      if (isNaN(num)) {
+        document.getElementById('result').innerText = 'Invalid input. Please enter a valid number.';
+        return;
+      }
+      const result = num / 17.5;
+      document.getElementById('result').innerText = `Result: ${result}`;
+    }
+    function divideNumber() {
+  const input = document.getElementById('inputNumber').value;
+  if(input === '') {
+    document.getElementById('result').innerText = 'Please enter a number.';
+    return;
+  }
+  const num = Number(input);
+  if (isNaN(num)) {
+    document.getElementById('result').innerText = 'Invalid input. Please enter a valid number.';
+    return;
+  }
+  const result = (num / 17.5).toFixed(2);
+  document.getElementById('result').innerText = `Result: ${result}`;
+}
+
+  </script>
+
+</body>
+</html>
